@@ -2,7 +2,7 @@
 
 > Professionele Nederlandse arbodienstverlening: verzuimbegeleiding, RI&E-toetsing,
 > PAGO/PMO, aanstellingskeuringen, bedrijfsarts en whitelabel-diensten.
-> Gevestigd in Amsterdam, werkzaam in heel Nederland. KVK 94098344.
+> Gevestigd in Amsterdam. Spreekuur in Friesland, Groningen, Overijssel en Drenthe; advies en whitelabel in heel Nederland. KVK 94098344.
 
 ## Whitelabel
 - [Whitelabel arbodienstverlening](https://dekunstvanwerken.nl/whitelabel.html): bedrijfsarts en gecertificeerde kerndeskundigen onder uw eigen merk, voor tussenpersonen, verzekeraars en arbodiensten.
@@ -11,7 +11,7 @@
 - [Alle diensten](https://dekunstvanwerken.nl/diensten/)
 - [Verzuimbegeleiding](https://dekunstvanwerken.nl/diensten/verzuimbegeleiding.html): begeleiding conform Wet verbetering poortwachter, direct door de bedrijfsarts.
 - [Bedrijfsarts](https://dekunstvanwerken.nl/diensten/bedrijfsarts.html): spreekuur, open spreekuur, second opinion, basiscontract.
-- [RI&E-toetsing](https://dekunstvanwerken.nl/diensten/rie-toetsing.html): toetsing door gecertificeerde kerndeskundige.
+- [RI&E-toetsing](https://dekunstvanwerken.nl/diensten/rie-toetsing.html): RI&E laten toetsen door een gecertificeerde kerndeskundige met wie wij samenwerken.
 - [PAGO / PMO](https://dekunstvanwerken.nl/diensten/pago-pmo.html): periodiek en preventief medisch onderzoek.
 - [Aanstellingskeuringen](https://dekunstvanwerken.nl/diensten/aanstellingskeuring.html): keuringen conform Wet op de medische keuringen.
 - [Preventieadvies](https://dekunstvanwerken.nl/diensten/preventieadvies.html): werkplekonderzoek, PSA, duurzame inzetbaarheid.
@@ -21,6 +21,9 @@
 - [Wet verbetering poortwachter: stappenplan](https://dekunstvanwerken.nl/kennisbank/wet-verbetering-poortwachter-stappenplan.html)
 - [Wat doet een bedrijfsarts?](https://dekunstvanwerken.nl/kennisbank/wat-doet-een-bedrijfsarts.html)
 - [Is een RI&E verplicht?](https://dekunstvanwerken.nl/kennisbank/rie-verplicht.html)
+- [Wie mag de RI&E inzien?](https://dekunstvanwerken.nl/kennisbank/wie-mag-de-rie-inzien.html)
+- [Wat kost een RI&E (en de toetsing)?](https://dekunstvanwerken.nl/kennisbank/wat-kost-een-rie.html)
+- [Bedrijfsarts of arboarts: wat is het verschil?](https://dekunstvanwerken.nl/kennisbank/bedrijfsarts-of-arboarts.html)
 - [PAGO of PMO: het verschil](https://dekunstvanwerken.nl/kennisbank/pago-vs-pmo.html)
 - [Opbouwschema bij re-integratie](https://dekunstvanwerken.nl/kennisbank/opbouwschema-re-integratie.html)
 - [Whitelabel arbodienstverlening: wat is het?](https://dekunstvanwerken.nl/kennisbank/whitelabel-arbodienst-wat-is-het.html)

@@ -20,19 +20,19 @@
   </url>
   <url>
     <loc>https://dekunstvanwerken.nl/kennisbank/</loc>
-    <lastmod>2026-08-25</lastmod>
+    <lastmod>2026-11-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://dekunstvanwerken.nl/opbouwschema.html</loc>
-    <lastmod>2026-08-25</lastmod>
+    <lastmod>2026-11-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://dekunstvanwerken.nl/fml.html</loc>
-    <lastmod>2026-07-02</lastmod>
+    <lastmod>2026-11-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -50,13 +50,13 @@
   </url>
   <url>
     <loc>https://dekunstvanwerken.nl/diensten/rie-toetsing.html</loc>
-    <lastmod>2026-08-25</lastmod>
+    <lastmod>2026-11-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://dekunstvanwerken.nl/diensten/pago-pmo.html</loc>
-    <lastmod>2026-08-25</lastmod>
+    <lastmod>2026-11-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -80,19 +80,19 @@
   </url>
   <url>
     <loc>https://dekunstvanwerken.nl/kennisbank/wet-verbetering-poortwachter-stappenplan.html</loc>
-    <lastmod>2026-08-25</lastmod>
+    <lastmod>2026-11-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://dekunstvanwerken.nl/kennisbank/wat-doet-een-bedrijfsarts.html</loc>
-    <lastmod>2026-08-25</lastmod>
+    <lastmod>2026-11-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://dekunstvanwerken.nl/kennisbank/rie-verplicht.html</loc>
-    <lastmod>2026-08-25</lastmod>
+    <lastmod>2026-11-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -104,7 +104,7 @@
   </url>
   <url>
     <loc>https://dekunstvanwerken.nl/kennisbank/opbouwschema-re-integratie.html</loc>
-    <lastmod>2026-08-25</lastmod>
+    <lastmod>2026-11-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -131,5 +131,23 @@
     <lastmod>2026-07-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://dekunstvanwerken.nl/kennisbank/wie-mag-de-rie-inzien.html</loc>
+    <lastmod>2026-11-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dekunstvanwerken.nl/kennisbank/wat-kost-een-rie.html</loc>
+    <lastmod>2026-11-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dekunstvanwerken.nl/kennisbank/bedrijfsarts-of-arboarts.html</loc>
+    <lastmod>2026-11-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
 </urlset>
