@@ -1,0 +1,314 @@
+{
+  "site": "dekunstvanwerken.nl",
+  "days": 30,
+  "classifier": 5,
+  "hosting_asn_rule": true,
+  "generated": "2026-12-09 09:50 UTC",
+  "requests": 58222,
+  "own_hits": 81,
+  "mix": {
+    "bot": 3291,
+    "engine": 2,
+    "scraper": 581,
+    "datacenter": 31064,
+    "oneshot": 4681,
+    "nocss": 8502,
+    "human": 10101
+  },
+  "views": 902,
+  "ips": 136,
+  "browsers": 112,
+  "oneshot_ip_days": 1829,
+  "nocss_ip_days": 150,
+  "nocss_rule": true,
+  "leads": {
+    "total": 0,
+    "by_type": {
+      "werkgever": 0,
+      "whitelabel": 0,
+      "anders": 0
+    },
+    "by_day": []
+  },
+  "by_day": [
+    {
+      "date": "2026-11-25",
+      "views": 44,
+      "ips": 11
+    },
+    {
+      "date": "2026-11-26",
+      "views": 12,
+      "ips": 5
+    },
+    {
+      "date": "2026-11-27",
+      "views": 49,
+      "ips": 12
+    },
+    {
+      "date": "2026-11-28",
+      "views": 54,
+      "ips": 28
+    },
+    {
+      "date": "2026-11-29",
+      "views": 68,
+      "ips": 18
+    },
+    {
+      "date": "2026-11-30",
+      "views": 55,
+      "ips": 20
+    },
+    {
+      "date": "2026-12-01",
+      "views": 204,
+      "ips": 13
+    },
+    {
+      "date": "2026-12-02",
+      "views": 124,
+      "ips": 16
+    },
+    {
+      "date": "2026-12-03",
+      "views": 24,
+      "ips": 16
+    },
+    {
+      "date": "2026-12-04",
+      "views": 30,
+      "ips": 11
+    },
+    {
+      "date": "2026-12-05",
+      "views": 149,
+      "ips": 9
+    },
+    {
+      "date": "2026-12-06",
+      "views": 28,
+      "ips": 11
+    },
+    {
+      "date": "2026-12-07",
+      "views": 10,
+      "ips": 9
+    },
+    {
+      "date": "2026-12-08",
+      "views": 6,
+      "ips": 4
+    },
+    {
+      "date": "2026-12-09",
+      "views": 45,
+      "ips": 8
+    }
+  ],
+  "pages": [
+    {
+      "path": "/",
+      "n": 213
+    },
+    {
+      "path": "/whitelabel.html",
+      "n": 52
+    },
+    {
+      "path": "/opbouwschema.html",
+      "n": 49
+    },
+    {
+      "path": "/diensten/verzuimbegeleiding.html",
+      "n": 40
+    },
+    {
+      "path": "/fml.html",
+      "n": 39
+    },
+    {
+      "path": "/diensten/rie-toetsing.html",
+      "n": 39
+    },
+    {
+      "path": "/diensten/pago-pmo.html",
+      "n": 39
+    },
+    {
+      "path": "/diensten/preventieadvies.html",
+      "n": 38
+    },
+    {
+      "path": "/diensten/aanstellingskeuring.html",
+      "n": 37
+    },
+    {
+      "path": "/diensten/bedrijfsarts.html",
+      "n": 37
+    },
+    {
+      "path": "/kennisbank/wet-verbetering-poortwachter-stappenplan.html",
+      "n": 36
+    },
+    {
+      "path": "/diensten/",
+      "n": 35
+    },
+    {
+      "path": "/izp.html",
+      "n": 33
+    },
+    {
+      "path": "/voorwaarden.html",
+      "n": 30
+    },
+    {
+      "path": "/privacybeleid.html",
+      "n": 30
+    }
+  ],
+  "conversion": [
+    {
+      "path": "/whitelabel.html",
+      "n": 52
+    },
+    {
+      "path": "/opbouwschema.html",
+      "n": 49
+    },
+    {
+      "path": "/fml.html",
+      "n": 39
+    },
+    {
+      "path": "/izp.html",
+      "n": 33
+    }
+  ],
+  "referrers": [
+    {
+      "ref": "https://www.google.com/",
+      "n": 50
+    },
+    {
+      "ref": "https://www.bing.com/",
+      "n": 6
+    },
+    {
+      "ref": "https://theartofwork.nl",
+      "n": 5
+    },
+    {
+      "ref": "https://www.dekunstvanhetwerken.nl/",
+      "n": 3
+    },
+    {
+      "ref": "https://dekunstvanhetwerken.nl",
+      "n": 3
+    },
+    {
+      "ref": "https://kunstvanhetwerken.nl",
+      "n": 3
+    },
+    {
+      "ref": "https://www.kunstvanhetwerken.nl",
+      "n": 3
+    },
+    {
+      "ref": "https://www.dekunstvanhetwerken.nl",
+      "n": 3
+    },
+    {
+      "ref": "https://kunstvanwerken.nl",
+      "n": 3
+    },
+    {
+      "ref": "https://www.kunstvanwerken.nl",
+      "n": 3
+    }
+  ],
+  "crawlers": [
+    {
+      "ua": "curl/8.7.1",
+      "n": 1445
+    },
+    {
+      "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatibl",
+      "n": 275
+    },
+    {
+      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/",
+      "n": 268
+    },
+    {
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+      "n": 239
+    },
+    {
+      "ua": "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.c",
+      "n": 106
+    },
+    {
+      "ua": "Mozilla/5.0 (compatible; VelenPublicWebCrawler/1.0; +https:/",
+      "n": 56
+    }
+  ],
+  "scrapers": [
+    {
+      "ip": "45.138.12.89",
+      "pages": 119
+    },
+    {
+      "ip": "45.138.12.24",
+      "pages": 116
+    }
+  ],
+  "notfound": [
+    {
+      "path": "/kennisbank/arousal-performance-curve.html",
+      "n": 9
+    },
+    {
+      "path": "/readme.html",
+      "n": 6
+    },
+    {
+      "path": "/swagger-ui.html",
+      "n": 6
+    },
+    {
+      "path": "/admin.html",
+      "n": 4
+    },
+    {
+      "path": "/kennisbank/arousal-performance-curve.md",
+      "n": 1
+    },
+    {
+      "path": "/kennisbank/index.json",
+      "n": 1
+    },
+    {
+      "path": "/1adw029qty97rrj6y9dlxtig3.html",
+      "n": 1
+    },
+    {
+      "path": "/1stlddcycr8qcydgok4p4zfzh.html",
+      "n": 1
+    },
+    {
+      "path": "/contact.html",
+      "n": 1
+    }
+  ],
+  "errors": [
+    {
+      "status": "405",
+      "path": "/",
+      "n": 94
+    }
+  ],
+  "server_errors": {}
+}
